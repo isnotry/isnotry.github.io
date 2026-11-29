@@ -19,6 +19,16 @@
 #   ⚠️ 站点 assets/img/projects/ 已于 2026-10-19 清空，图不跟仓库推。
 #   配色遵循 writing/images/product-cover/design.md（不是 post-cover 那份）。
 #   改了项目定位/语言标签就重跑一次脚本 + 重新上传。
+- name: MarketFlow
+  desc: 本地运行的行情跟踪仪表盘：14 个面板 / 30 条指标每日自动从交易所、外汇局等公开数据源抓取入库，历史越用越全。需本机运行，数据只落本地 SQLite。
+  url: https://github.com/isnotry/market-flow
+  demo:
+  lang: Python
+  lang_class: lang-py
+  date: "2026-11-29T22:55"
+  updated: "2026-11-29"
+  shot: https://img.kingsir.work/i/20261129/project-marketflow.webp
+  shot_alt: MarketFlow 项目卡：本地行情跟踪仪表盘
 - name: LifeGuide
   desc: 饮食、锻炼、睡眠三份可执行的生活指南：把一天里的关键决定拆成数字口径与具体动作，50 条编号来源可查。四页单文件静态站，零依赖。
   url: https://github.com/isnotry/life-guide
