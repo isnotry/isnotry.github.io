@@ -48,7 +48,7 @@ is_home: true
     </div>
     <div class="grid grid-projects">
       {% assign projects = site.data.projects | sort: "date" | reverse %}
-      {% for p in projects limit:6 %}
+      {% for p in projects %}
         {% include project-card.html project=p %}
       {% endfor %}
     </div>
