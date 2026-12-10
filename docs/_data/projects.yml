@@ -19,6 +19,16 @@
 #   ⚠️ 站点 assets/img/projects/ 已于 2026-10-19 清空，图不跟仓库推。
 #   配色遵循 writing/images/product-cover/design.md（不是 post-cover 那份）。
 #   改了项目定位/语言标签就重跑一次脚本 + 重新上传。
+- name: ChessGuide
+  desc: 国际象棋入门的五页学习站：棋盘与记谱、学者将杀的识别与防御、后翼弃兵三条路线、开局原则；关键局面配白话步骤表，点一行棋子就走到那一步。
+  url: https://github.com/isnotry/chess-guide
+  demo: https://kingsir.work/chess-guide/
+  lang: HTML
+  lang_class: lang-html
+  date: "2026-12-10T14:33"
+  updated: "2026-12-10"
+  shot: https://img.kingsir.work/i/20261210/project-chessguide.webp
+  shot_alt: ChessGuide 项目卡：四步将死怎么防，点一步看一步
 - name: MarketFlow
   desc: 本地运行的行情跟踪仪表盘：14 个面板 / 30 条指标每日自动从交易所、外汇局等公开数据源抓取入库，历史越用越全。需本机运行，数据只落本地 SQLite。
   url: https://github.com/isnotry/market-flow
