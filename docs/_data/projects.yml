@@ -27,7 +27,7 @@
   lang_class: lang-html
   date: "2026-12-10T14:33"
   updated: "2026-12-10"
-  shot: https://img.kingsir.work/i/20261210/project-chessguide.webp
+  shot: https://img.kingsir.work/i/20261210/project-chessguide-e55b7a.webp
   shot_alt: ChessGuide 项目卡：四步将死怎么防，点一步看一步
 - name: MarketFlow
   desc: 本地运行的行情跟踪仪表盘：14 个面板 / 30 条指标每日自动从交易所、外汇局等公开数据源抓取入库，历史越用越全。需本机运行，数据只落本地 SQLite。
