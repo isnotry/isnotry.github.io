@@ -19,6 +19,17 @@
 #   ⚠️ 站点 assets/img/projects/ 已于 2026-10-19 清空，图不跟仓库推。
 #   配色遵循 writing/images/product-cover/design.md（不是 post-cover 那份）。
 #   改了项目定位/语言标签就重跑一次脚本 + 重新上传。
+- name: SnapPlain
+  slug: snapplain
+  desc: macOS 菜单栏小工具：⌥⇧S 框选截图即复制到剪贴板，⌥⇧V 把复制来的富文本剥成纯文本。原生 Swift 零第三方依赖，不联网，安装包约 2 MB。
+  url: https://github.com/isnotry/SnapPlain
+  demo:
+  lang: Swift
+  lang_class: lang-swift
+  date: "2026-12-17T20:40"
+  updated: "2026-12-17"
+  shot: https://img.kingsir.work/i/20261217/project-snapplain.webp
+  shot_alt: SnapPlain 项目卡：框选截图 · 清除文字格式
 - name: ChessGuide
   slug: chess-guide
   desc: 国际象棋入门的五页学习站：棋盘与记谱、学者将杀的识别与防御、后翼弃兵三条路线、开局原则；关键局面配白话步骤表，点一行棋子就走到那一步。
