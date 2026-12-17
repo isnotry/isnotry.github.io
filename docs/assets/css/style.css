@@ -472,7 +472,27 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 .project-meta { margin-bottom: 22px; }
 .project-meta .lang { display: inline-flex; align-items: center; gap: 6px; }
 .project-meta .lang .ld { width: 10px; height: 10px; border-radius: 50%; }
-.project-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+/* 简介页操作区：左源码（描边按钮）、右在线试用（高亮胶囊），与首页/列表页统一 */
+.project-actions .src {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13px; font-weight: 600; color: var(--muted);
+  padding: 5px 12px; border: 1px solid var(--border); border-radius: 8px;
+  transition: color .2s, border-color .2s, background .2s;
+}
+.project-actions .src svg { width: 14px; height: 14px; }
+.project-actions .src:hover { color: var(--text); border-color: var(--border-strong); }
+.project-actions .demo {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13px; font-weight: 600; color: var(--accent-ink);
+  background: var(--accent-soft); padding: 5px 14px; border-radius: 999px;
+  border: 1px solid transparent; transition: all .2s ease;
+}
+.project-actions .demo svg { width: 13px; height: 13px; }
+.project-actions .demo:hover {
+  background: transparent; border-color: var(--accent);
+  color: var(--accent); transform: translateY(-1px);
+}
 .project-foot { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
 .btn {
   display: inline-flex; align-items: center; gap: 6px;
