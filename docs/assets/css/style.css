@@ -483,7 +483,7 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 .project-actions .src svg { width: 14px; height: 14px; }
 .project-actions .src:hover { color: var(--text); border-color: var(--border-strong); }
 .project-actions .demo {
-  margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+  display: inline-flex; align-items: center; gap: 5px;
   font-size: 13px; font-weight: 600; color: var(--accent-ink);
   background: var(--accent-soft); padding: 5px 14px; border-radius: 999px;
   border: 1px solid transparent; transition: all .2s ease;
