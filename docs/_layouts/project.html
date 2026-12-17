@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{% assign proj = nil %}
+{% for p in site.data.projects %}{% if p.slug == page.slug %}{% assign proj = p %}{% endif %}{% endfor %}
+<div class="container">
+  <div class="post-wrap">
+    <article class="post-main">
+      <div class="post-hero project-hero">
+        {% if proj.shot %}
+        <div class="cover cover-img"><img src="{{ proj.shot }}" alt="{{ proj.shot_alt | default: proj.name }}" decoding="async" width="1200" height="630"></div>
+        {% endif %}
+        <div class="tags">
+          <a class="tag" href="{{ "/projects/" | relative_url }}">项目</a>
+          {% if proj.lang %}<span class="tag">{{ proj.lang }}</span>{% endif %}
+        </div>
+        <h1>{{ proj.name }}</h1>
+        <p class="project-lead">{{ proj.desc }}</p>
+        <div class="post-meta project-meta">
+          {% if proj.lang %}<span class="lang"><span class="ld {{ proj.lang_class }}"></span>{{ proj.lang }}</span>{% endif %}
+          <span>MIT 许可</span>
+          <span>更新于 {{ proj.updated | default: proj.date | date: "%Y-%m-%d" }}</span>
+        </div>
+        <div class="project-actions">
+          {% if proj.demo %}
+          <a class="btn btn-primary" href="{{ proj.demo }}" target="_blank" rel="noopener">在线试用</a>
+          {% endif %}
+          <a class="btn btn-ghost" href="{{ proj.url }}" target="_blank" rel="noopener">GitHub 源码</a>
+        </div>
+      </div>
+
+      <div class="prose">
+        {{ content }}
+      </div>
+
+      <div class="project-foot">
+        <a class="btn btn-ghost" href="{{ "/projects/" | relative_url }}">← 返回项目列表</a>
+        <a class="btn btn-ghost" href="{{ proj.url }}" target="_blank" rel="noopener">在 GitHub 查看完整 README →</a>
+      </div>
+    </article>
+
+    <aside class="toc">
+      <div class="toc-title">本页目录</div>
+      <ul id="toc-list"></ul>
+    </aside>
+  </div>
+</div>

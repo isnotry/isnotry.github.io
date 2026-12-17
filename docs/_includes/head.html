@@ -8,6 +8,9 @@
 {%- assign seo_kw = page.keywords | default: site.keywords -%}
 {%- assign page_url = page.url | default: "/" -%}
 {%- assign canonical = site.url | append: page_url -%}
+{%- if page.layout == "project" -%}
+{%- for p in site.data.projects -%}{%- if p.slug == page.slug -%}{%- assign pmeta = p -%}{%- endif -%}{%- endfor -%}
+{%- endif -%}
 {%- comment -%}
   og:image 选取顺序：
     1. cover_og   —— 专用分享图（建议 1200x630 / 1.91:1，微信推特不裁切）。有就用它
@@ -175,6 +178,27 @@
             "datePublished": "{{ post.date | date: "%Y-%m-%d" }}"
           }{% unless forloop.last %},{% endunless %}{% endfor %}
         ]
+      }{% endif %}{% endif %}{% if page.layout == "project" %}{% if pmeta %},
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "{{ canonical }}#project",
+        "name": {{ pmeta.name | jsonify }},
+        "description": {{ pmeta.desc | jsonify }},
+        "url": {{ canonical | jsonify }},
+        "codeRepository": {{ pmeta.url | jsonify }},
+        "programmingLanguage": {{ pmeta.lang | jsonify }},
+        "datePublished": "{{ pmeta.date | date: "%Y-%m-%d" }}",
+        "dateModified": "{{ pmeta.updated | default: pmeta.date | date: "%Y-%m-%d" }}",
+        "license": "https://opensource.org/licenses/MIT",
+        "inLanguage": "zh-CN",
+        "author": { "@id": "{{ site.url }}/#person" },
+        "image": {
+          "@type": "ImageObject",
+          "url": {{ pmeta.shot | jsonify }},
+          "width": 1200,
+          "height": 630,
+          "caption": {{ pmeta.shot_alt | jsonify }}
+        }
       }{% endif %}{% endif %}
     ]
   }

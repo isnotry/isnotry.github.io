@@ -36,6 +36,14 @@ sitemap: false
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  {% for p in projects %}{% if p.slug %}
+  <url>
+    <loc>{{ site.url }}/projects/{{ p.slug }}/</loc>
+    <lastmod>{{ p.updated | default: p.date | date: "%Y-%m-%d" }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  {% endif %}{% endfor %}
   {%- comment -%}
     travel-shanghai 的两个语言版本是同域下的真实页面（各自 canonical 自引用、
     互挂 hreflang），但它们的源文件在 travel-shanghai 仓库里，projects 循环只会带出
