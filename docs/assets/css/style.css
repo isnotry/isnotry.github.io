@@ -372,7 +372,6 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 }
 
 .project-item .p-foot { display: flex; gap: 8px; align-items: center; margin-top: auto; padding-top: 4px; }
-.project-item .p-foot .intro,
 .project-item .p-foot .demo,
 .project-item .p-foot .src {
   display: inline-flex; align-items: center; gap: 5px;
@@ -380,10 +379,8 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
   padding: 4px 10px; border: 1px solid var(--border); border-radius: 8px;
   transition: color .2s, border-color .2s, background .2s;
 }
-.project-item .p-foot .intro svg,
 .project-item .p-foot .demo svg,
 .project-item .p-foot .src svg { width: 13px; height: 13px; }
-.project-item .p-foot .intro:hover { color: var(--accent-ink); border-color: var(--accent); background: var(--accent-soft); }
 .project-item .p-foot .demo:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .project-item .p-foot .src { margin-left: auto; }
 .project-item .p-foot .src:hover { color: var(--text); border-color: var(--border-strong); }
