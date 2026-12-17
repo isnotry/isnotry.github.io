@@ -15,6 +15,7 @@ cover_h: 630
 
 一个「古籍 → Anki 卡组」的生成器：选书、选卡型、实时预览，浏览器内建库打包，下载 `.apkg` 直接导入 Anki 就能复习。生成全程在浏览器完成（`sql.js` 建库 + `JSZip` 打包），没有后端、没有上传，文本全部内置，断网也能用。
 
+![AnkiMaker 首页：选书与卡型、卡片实时预览、生成 .apkg 与模板编辑器](https://img.kingsir.work/i/20261217/project-ankimaker-shot.webp)
 ## 内置古籍
 
 | 书 | 笔记数 | 拆分方式 |

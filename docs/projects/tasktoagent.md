@@ -17,6 +17,7 @@ cover_h: 630
 
 它同时是「给 agent 用的任务接口」：认领、续租、写日志、交付产出全部有结构化接口，支持 MCP 的 agent 可以直接调用。
 
+![TaskToAgent 网页看板：任务分七列流转，卡片带优先级、标签与负责人](https://img.kingsir.work/i/20261217/project-tasktoagent-shot.webp)
 ## 主要特性
 
 - **七列看板**：灵感区 → 待办 → 进行中 → 阻塞 → 待验收 → 已完成 → 存档，面板内可直接添加、拖动。

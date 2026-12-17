@@ -17,6 +17,9 @@ cover_h: 630
 
 中英两版**不是互译**：中文版写给国内读者（地铁、抢票、天气穿搭、避坑），英文版写给入境游客（240 小时过境免签、支付、网络）。同一个景点有两套文案，两版还各有自己的配色与排版。
 
+![TravelShanghai 中文版首页：欢迎来上海主视觉与行前须知](https://img.kingsir.work/i/20261217/project-travel-shanghai-shot.webp)
+
+![TravelShanghai 英文版首页：英文读者视角的上海指南](https://img.kingsir.work/i/20261217/project-travel-shanghai-shot-en.webp)
 ## 主要特性
 
 - **58 个景点，7 个分类**：城市地标、园林古镇、博物馆、艺术街区、演出娱乐、亲子乐园、寺庙古建。

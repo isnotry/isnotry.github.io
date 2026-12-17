@@ -17,6 +17,7 @@ PinPaste 是一款 macOS 桌面剪贴板历史工具：后台常驻并记录你�
 
 形态是 Tauri 2 壳（Rust 后端 + React 前端），没有服务端、没有账号、不联网 —— 全部数据落在本机的一个 SQLite 文件里，窗口默认 440 × 620，用完即隐。
 
+![PinPaste 主窗口：剪贴板历史列表，左侧按来源 App 筛选，顶部搜索框](https://img.kingsir.work/i/20261217/project-pinpaste-shot.webp)
 ## 主要特性
 
 - **自动记录**：后台线程每 700 ms 轮询一次剪贴板，文本与图片都存，同内容不重复入库。

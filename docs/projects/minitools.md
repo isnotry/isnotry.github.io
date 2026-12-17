@@ -15,6 +15,7 @@ cover_h: 630
 
 一组不用安装、不用联网、也不用起服务的网页小工具。每个工具独占一个目录，核心只有一个 `index.html`（HTML、CSS、JavaScript 全部内联）；用到的第三方库全部放进各自的 `vendor/` 目录 —— 从打开到导出，一次网络请求都不会发出。
 
+![MiniTools 首页：工具卡片网格，右上角可切换语言与主题](https://img.kingsir.work/i/20261217/project-minitools-shot.webp)
 ## 11 个工具
 
 | 工具 | 说明 |

@@ -15,6 +15,7 @@ cover_h: 630
 
 一个极简的记账 + AA 分摊小工具：不注册、不登录、不上传，数据只存在自己浏览器的 `localStorage` 里。网页端是一个单文件（`web/index.html`，HTML / CSS / JS 全部内联），零依赖、零构建、零后端，双击就能用。
 
+![SplitLedger 记账页：左侧逐行记账、右侧实时合计，下方记录与 AA 结算](https://img.kingsir.work/i/20261217/project-splitledger-shot.webp)
 ## 主要特性
 
 - **极简记账**：每行一条，像发消息一样写：`午饭 18`、`打车 23.5`、`报销到账 +120`。

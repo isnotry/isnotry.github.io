@@ -17,6 +17,7 @@ cover_h: 630
 
 Tauri 2（Rust）做壳、React + Konva 做画布，提示词改写走视觉模型（默认 `gpt-4o-mini`）。API Key 与生成结果都只存本机，模型请求由 Rust 侧直发，WebView 里没有明文密钥。
 
+![DesignWorkbench 工作台：画布上圈选两块区域并填写中文说明，右侧列出待改写提示词](https://img.kingsir.work/i/20261217/project-design-workbench-shot.webp)
 ## 主要特性
 
 - **只改圈出来的地方**：笔迹与套索导出成遮罩，透明处才是可编辑区域，其余像素不动。

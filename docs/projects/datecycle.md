@@ -17,6 +17,7 @@ cover_h: 630
 
 没有后端、没有构建步骤、没有第三方依赖 —— `index.html` + `script.js` + `database/` 就是全部。换算数据以 JSON 形式随仓库分发，页面运行时只读同源静态文件，不联网、不注册、不上报。
 
+![DateCycle 日期对照表：起止日期、选项与生成结果表格](https://img.kingsir.work/i/20261217/project-datecycle-shot.webp)
 ## 主要特性
 
 - **73,048 天农历数据**：1901-01-01 到 2100-12-31，含干支纪年、生肖与闰月标记。

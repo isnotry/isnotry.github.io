@@ -20,6 +20,9 @@ cover_h: 630
 - **结论**：顺着「贵不贵 / 筹码稳不稳 / 能不能拿」三个问题给出判断，而不是丢一堆原始数字。
 - **数据源**：腾讯财经、东方财富、同花顺的公开接口。仅用于研究参考，不构成投资建议。
 
+![StockVal 股票导航页：按 PE(TTM) 排序的估值体检卡片](https://img.kingsir.work/i/20261217/project-stockval-shot.webp)
+
+![StockVal 手机分享卡片：单只股票的估值结论摘要](https://img.kingsir.work/i/20261217/project-stockval-share.webp)
 ## 七个数据维度
 
 | 维度 | 内容 |
