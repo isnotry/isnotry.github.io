@@ -2,6 +2,8 @@
 # lang_class 映射到 style.css 里的 .lang-* 圆点颜色
 # stars 留空则不显示星标（避免 0 star 的噪声）
 # demo 留空则不显示「在线试用」入口（例如需要自建服务或本地安装的项目）
+# release：无 demo 时显示的「下载产物」直链（最新 GitHub Release 的资源地址；发新版时同步更新）
+#   Releases 页：https://github.com/isnotry/<Repo>/releases
 # date 用于排序：首页按 date 从新到旧渲染（见 index.html）
 #   取仓库创建时间（已换算为北京时间），写成带引号的 ISO 串且带时分
 #   同天项目若不带时分，sort + reverse 后相对顺序会翻转
@@ -24,6 +26,7 @@
   desc: macOS 菜单栏小工具：⌥⇧S 框选截图即复制到剪贴板，⌥⇧V 把复制来的富文本剥成纯文本。原生 Swift 零第三方依赖，不联网，安装包约 2 MB。
   url: https://github.com/isnotry/SnapPlain
   demo:
+  release: https://github.com/isnotry/SnapPlain/releases/download/v0.4.3/SnapPlain-0.4.3.zip
   lang: Swift
   lang_class: lang-swift
   date: "2026-12-17T20:40"
@@ -121,6 +124,7 @@
   slug: pinpaste
   desc: macOS 剪贴板管理器（Tauri 2 + React 19），记录文本与图片、标记来源与收藏，即时搜索，需本地安装。
   url: https://github.com/isnotry/PinPaste
+  release: https://github.com/isnotry/PinPaste/releases/download/v0.1.0/pinpaste_0.1.0_aarch64.dmg
   lang: TypeScript
   lang_class: lang-ts
   date: "2026-09-30T21:08"

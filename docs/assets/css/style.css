@@ -269,15 +269,15 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 }
 .project .p-foot .src svg { width: 13px; height: 13px; }
 .project .p-foot .src:hover { color: var(--text); border-color: var(--border-strong); }
-/* 在线试用入口（右对齐胶囊按钮） */
-.project .p-foot .demo {
-  margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+/* 在线试用 / 下载产物入口（高亮胶囊按钮，居左排列） */
+.project .p-foot .demo, .project .p-foot .dl {
+  display: inline-flex; align-items: center; gap: 5px;
   font-size: 13px; font-weight: 600; color: var(--accent-ink);
   background: var(--accent-soft); padding: 4px 12px; border-radius: 999px;
   border: 1px solid transparent; transition: all .2s ease;
 }
-.project .p-foot .demo svg { width: 13px; height: 13px; }
-.project .p-foot .demo:hover {
+.project .p-foot .demo svg, .project .p-foot .dl svg { width: 13px; height: 13px; }
+.project .p-foot .demo:hover, .project .p-foot .dl:hover {
   background: transparent; border-color: var(--accent);
   color: var(--accent); transform: translateY(-1px);
 }
@@ -386,15 +386,15 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 }
 .project-item .p-foot .src svg { width: 13px; height: 13px; }
 .project-item .p-foot .src:hover { color: var(--text); border-color: var(--border-strong); }
-/* 在线试用：与首页项目卡同款胶囊按钮，右对齐 */
-.project-item .p-foot .demo {
-  margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+/* 在线试用 / 下载产物：与首页项目卡同款胶囊按钮，居左排列 */
+.project-item .p-foot .demo, .project-item .p-foot .dl {
+  display: inline-flex; align-items: center; gap: 5px;
   font-size: 13px; font-weight: 600; color: var(--accent-ink);
   background: var(--accent-soft); padding: 4px 12px; border-radius: 999px;
   border: 1px solid transparent; transition: all .2s ease;
 }
-.project-item .p-foot .demo svg { width: 13px; height: 13px; }
-.project-item .p-foot .demo:hover {
+.project-item .p-foot .demo svg, .project-item .p-foot .dl svg { width: 13px; height: 13px; }
+.project-item .p-foot .demo:hover, .project-item .p-foot .dl:hover {
   background: transparent; border-color: var(--accent);
   color: var(--accent); transform: translateY(-1px);
 }
@@ -474,7 +474,7 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 .project-meta .lang { display: inline-flex; align-items: center; gap: 6px; }
 .project-meta .lang .ld { width: 10px; height: 10px; border-radius: 50%; }
 .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-/* 简介页操作区：左源码（描边按钮）、右在线试用（高亮胶囊），与首页/列表页统一 */
+/* 简介页操作区：源码（描边按钮）+ 在线试用/下载产物（高亮胶囊），均居左，与首页/列表页统一 */
 .project-actions .src {
   display: inline-flex; align-items: center; gap: 5px;
   font-size: 13px; font-weight: 600; color: var(--muted);
@@ -483,14 +483,14 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 }
 .project-actions .src svg { width: 14px; height: 14px; }
 .project-actions .src:hover { color: var(--text); border-color: var(--border-strong); }
-.project-actions .demo {
+.project-actions .demo, .project-actions .dl {
   display: inline-flex; align-items: center; gap: 5px;
   font-size: 13px; font-weight: 600; color: var(--accent-ink);
   background: var(--accent-soft); padding: 5px 14px; border-radius: 999px;
   border: 1px solid transparent; transition: all .2s ease;
 }
-.project-actions .demo svg { width: 13px; height: 13px; }
-.project-actions .demo:hover {
+.project-actions .demo svg, .project-actions .dl svg { width: 13px; height: 13px; }
+.project-actions .demo:hover, .project-actions .dl:hover {
   background: transparent; border-color: var(--accent);
   color: var(--accent); transform: translateY(-1px);
 }
