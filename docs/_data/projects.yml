@@ -63,7 +63,7 @@
   lang: HTML
   lang_class: lang-html
   date: "2026-11-07T13:49"
-  updated: "2026-11-08"
+  updated: "2026-11-09"
   shot: https://img.kingsir.work/i/20261108/project-lifeguide.webp
   shot_alt: LifeGuide 项目卡：饮食、锻炼、睡眠三份生活指南
 - name: DesignWorkbench
@@ -96,7 +96,7 @@
   lang: JavaScript
   lang_class: lang-js
   date: "2026-10-18T18:55"
-  updated: "2026-10-18"
+  updated: "2026-10-19"
   shot: https://img.kingsir.work/i/20261018/project-ankimaker.webp
   shot_alt: AnkiMaker 项目卡：把古籍做成 Anki 卡组
 - name: TaskToAgent
@@ -106,7 +106,7 @@
   lang: Node.js
   lang_class: lang-node
   date: "2026-10-03T14:48"
-  updated: "2026-10-03"
+  updated: "2026-10-09"
   shot: https://img.kingsir.work/i/20261018/project-tasktoagent.webp
   shot_alt: TaskToAgent 项目卡：任务分发给 agent 的调度中枢
 - name: StockVal
@@ -117,7 +117,7 @@
   lang: Python
   lang_class: lang-py
   date: "2026-09-30T21:13"
-  updated: "2026-09-30"
+  updated: "2026-11-07"
   shot: https://img.kingsir.work/i/20261018/project-stockval.webp
   shot_alt: StockVal 项目卡：A 股七维估值体检
 - name: PinPaste
@@ -128,7 +128,7 @@
   lang: TypeScript
   lang_class: lang-ts
   date: "2026-09-30T21:08"
-  updated: "2026-09-30"
+  updated: "2026-10-09"
   shot: https://img.kingsir.work/i/20261018/project-pinpaste.webp
   shot_alt: PinPaste 项目卡：macOS 剪贴板管理器
 - name: D2
@@ -139,7 +139,7 @@
   lang: HTML
   lang_class: lang-html
   date: "2026-09-30T20:41"
-  updated: "2026-09-30"
+  updated: "2026-11-09"
   shot: https://img.kingsir.work/i/20261018/project-d2.webp
   shot_alt: D2 项目卡：暗黑破坏神 II 中英双语攻略站
 - name: MiniTools
@@ -150,7 +150,7 @@
   lang: HTML
   lang_class: lang-html
   date: "2026-09-28T14:32"
-  updated: "2026-10-02"
+  updated: "2026-12-19"
   shot: https://img.kingsir.work/i/20261018/project-minitools.webp
   shot_alt: MiniTools 项目卡：双击即用的一组单文件小工具
 - name: SplitLedger
@@ -161,7 +161,7 @@
   lang: HTML
   lang_class: lang-html
   date: "2026-09-28T09:24"
-  updated: "2026-09-28"
+  updated: "2026-11-07"
   shot: https://img.kingsir.work/i/20261018/project-splitledger.webp
   shot_alt: SplitLedger 项目卡：一行一句话记一笔账
 - name: DateCycle
@@ -172,7 +172,7 @@
   lang: JavaScript
   lang_class: lang-js
   date: "2026-04-04"
-  updated: "2026-09-28"
+  updated: "2026-11-07"
   shot: https://img.kingsir.work/i/20261018/project-datecycle.webp
   shot_alt: DateCycle 项目卡：公历 · 农历 · 节气 · 假期对照
 - name: WebNote
@@ -182,6 +182,6 @@
   lang: Node.js
   lang_class: lang-node
   date: "2026-03-24"
-  updated: "2026-09-28"
+  updated: "2026-10-09"
   shot: https://img.kingsir.work/i/20261018/project-webnote.webp
   shot_alt: WebNote 项目卡：免注册的在线记事本
