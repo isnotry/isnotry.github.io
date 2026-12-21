@@ -23,10 +23,10 @@
 #   改了项目定位/语言标签就重跑一次脚本 + 重新上传。
 - name: SnapPlain
   slug: snapplain
-  desc: macOS 菜单栏小工具：⌥⇧S 框选截图并画笔标注，⌥⇧O 框选文字识别，⌥⇧V 把复制来的富文本剥成纯文本。原生 Swift 零第三方依赖，不联网，安装包约 2 MB。
+  desc: macOS 菜单栏小工具：⌥⇧S 框选截图并画笔标注/取色，⌥⇧O 框选文字识别，⌥⇧V 把复制来的富文本剥成纯文本。原生 Swift 零第三方依赖，不联网，安装包约 2 MB。
   url: https://github.com/isnotry/SnapPlain
   demo:
-  release: https://github.com/isnotry/SnapPlain/releases/download/v0.5.2/SnapPlain-0.5.2.zip
+  release: https://github.com/isnotry/SnapPlain/releases/download/v0.6.0/SnapPlain-0.6.0.zip
   lang: Swift
   lang_class: lang-swift
   date: "2026-12-17T20:40"
