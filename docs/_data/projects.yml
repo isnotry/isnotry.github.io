@@ -106,7 +106,7 @@
   lang: Node.js
   lang_class: lang-node
   date: "2026-10-03T14:48"
-  updated: "2026-10-09"
+  updated: "2026-12-21"
   shot: https://img.kingsir.work/i/20261018/project-tasktoagent.webp
   shot_alt: TaskToAgent 项目卡：任务分发给 agent 的调度中枢
 - name: StockVal
@@ -161,7 +161,7 @@
   lang: HTML
   lang_class: lang-html
   date: "2026-09-28T09:24"
-  updated: "2026-11-07"
+  updated: "2026-12-21"
   shot: https://img.kingsir.work/i/20261018/project-splitledger.webp
   shot_alt: SplitLedger 项目卡：一行一句话记一笔账
 - name: DateCycle
@@ -182,6 +182,6 @@
   lang: Node.js
   lang_class: lang-node
   date: "2026-03-24"
-  updated: "2026-10-09"
+  updated: "2026-12-21"
   shot: https://img.kingsir.work/i/20261018/project-webnote.webp
   shot_alt: WebNote 项目卡：免注册的在线记事本

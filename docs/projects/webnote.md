@@ -17,7 +17,7 @@ WebNote 把「随手记一段话，发个链接给对方」压到最短路径：
 
 前端是原生 HTML / CSS / JavaScript，没有任何打包步骤；后端只有一个 `server.js`，依赖只有 `express` 和 `uuid` 两个包。
 
-![WebNote 记事页：写下内容后生成分享链接，点击即可打开](https://img.kingsir.work/i/20261217/project-webnote-shot.webp)
+![WebNote 记事页：写下内容后生成分享链接，点击即可打开](https://img.kingsir.work/i/20261221/project-webnote-shot.webp)
 ## 主要特性
 
 - **免注册**：没有账号体系，打开首页直接开写。
